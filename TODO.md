@@ -46,7 +46,7 @@
 | ✔   | Tâche                                                                      | Qui | Statut  | Remarque |
 | --- | -------------------------------------------------------------------------- | --- | ------- | -------- |
 | [ ] | Dépôt Git créé et partagé avec l'enseignant                                |     | Bloqué |  On sait pas a qui partager le depot |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Jonathan    | Fait |          |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |     | À faire |          |
 | [ ] | Connexion à la base configurée et testée                                   |     | À faire |          |
 | [ ] | Répartition des tâches entre les deux membres du binôme                    |     | À faire |          |
